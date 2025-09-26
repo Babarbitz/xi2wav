@@ -1,0 +1,11 @@
+[package]
+name = "xi2wav"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+strip = true
+lto = true
+panic = "abort"
+opt-level = "z"
+codegen-units = 1
